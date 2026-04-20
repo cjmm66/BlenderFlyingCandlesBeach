@@ -1,0 +1,13 @@
+# Blender backups
+*.blend1
+*.blend2
+
+# Autosaves & temp
+*.blend@
+/autosave/
+/tmp/
+/cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
